@@ -1,6 +1,6 @@
 # Projet TP Git
 
-**Nom du projet : À REMPLACER PAR LE GROUPE**
+**Projet git : groupe4**
 
 Bienvenue dans ce petit TP Git.
 
